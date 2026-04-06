@@ -2545,6 +2545,26 @@ void APar_Unified_atom_Put(AtomicInfo *target_atom,
     break;
   }
 
+  case 64: { // somehow used for plID, but not cnID
+    target_atom->AtomicData[atom_data_pos] =
+        (ancillary_data & 0xff00000000000000) >> 24;
+    target_atom->AtomicData[atom_data_pos + 1] =
+        (ancillary_data & 0xff000000000000) >> 16;
+    target_atom->AtomicData[atom_data_pos + 2] =
+        (ancillary_data & 0xff0000000000) >> 8;
+    target_atom->AtomicData[atom_data_pos + 3] =
+        (ancillary_data & 0xff00000000) << 0;
+    target_atom->AtomicData[atom_data_pos + 4] =
+        (ancillary_data & 0xff000000) >> 24;
+    target_atom->AtomicData[atom_data_pos + 5] =
+        (ancillary_data & 0xff0000) >> 16;
+    target_atom->AtomicData[atom_data_pos + 6] = (ancillary_data & 0xff00) >> 8;
+    target_atom->AtomicData[atom_data_pos + 7] = (ancillary_data & 0xff) >> 0;
+    target_atom->AtomicLength += 8;
+    atom_data_pos += 8;
+    break;
+  }
+
   default: {
     break;
   }

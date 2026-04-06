@@ -2528,7 +2528,7 @@ int real_main(int argc, char *argv[]) {
                             NULL,
                             0,
                             data_value,
-                            32);
+                            64);
       break;
     }
 
