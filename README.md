@@ -98,6 +98,9 @@ Setting iTunes-style metadata tags
   --encodedBy    (string)     Set the name of the Person/company who encoded the file
   --apID         (string)     Set the Account Name
   --cnID         (number)     Set the iTunes Catalog ID (see --longhelp)
+  --atID         (number)     Set the iTunes Artist ID (see --longhelp)
+  --plID         (number)     Set the iTunes Playlist ID (see --longhelp)
+  --cmID         (number)     Set the iTunes Composer ID (see --longhelp)
   --geID         (number)     Set the iTunes Genre ID (see --longhelp)
   --xID          (string)     Set the vendor-supplied iTunes xID (see --longhelp)
   --gapless      (boolean)    Set the gapless playback flag
